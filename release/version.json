@@ -1,9 +1,9 @@
 {
-  "versionCode": 3,
-  "versionName": "1.1.1",
+  "versionCode": 4,
+  "versionName": "1.1.2",
   "force": false,
   "title": "发现新版本",
-  "changelog": "• 更新通道联调（1.1.1）\n• 支持检查更新\n• 设置页可支持开发者",
+  "changelog": "• 修复裁剪会丢掉贴纸/涂鸦\n• 旋转与贴纸、涂鸦、裁剪预览对齐\n• 照片编辑完成时合成顺序修正",
   "androidUrl": "https://github.com/lululuting/jianchang-release/raw/main/release/jianchang.apk",
   "iosUrl": ""
 }
