@@ -4,6 +4,6 @@
   "force": false,
   "title": "发现新版本",
   "changelog": "• 支持检查更新\n• 设置页可支持开发者\n• 暗色模式提示对比度优化",
-  "androidUrl": "https://github.com/lululuting/jianchang-release/releases/download/v1.1.0/jianchang.apk",
+  "androidUrl": "https://github.com/lululuting/jianchang-release/raw/main/release/jianchang.apk",
   "iosUrl": ""
 }
