@@ -1,9 +1,9 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
+  "versionCode": 3,
+  "versionName": "1.1.1",
   "force": false,
   "title": "发现新版本",
-  "changelog": "• 支持检查更新\n• 设置页可支持开发者\n• 暗色模式提示对比度优化",
+  "changelog": "• 更新通道联调（1.1.1）\n• 支持检查更新\n• 设置页可支持开发者",
   "androidUrl": "https://github.com/lululuting/jianchang-release/raw/main/release/jianchang.apk",
   "iosUrl": ""
 }
