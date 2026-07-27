@@ -1,9 +1,9 @@
 {
-  "versionCode": 4,
-  "versionName": "1.1.2",
+  "versionCode": 7,
+  "versionName": "1.1.5",
   "force": false,
   "title": "发现新版本",
-  "changelog": "• 修复裁剪会丢掉贴纸/涂鸦\n• 旋转与贴纸、涂鸦、裁剪预览对齐\n• 照片编辑完成时合成顺序修正",
-  "androidUrl": "https://github.com/lululuting/jianchang-release/raw/main/release/jianchang.apk",
+  "changelog": "• 修复「专业」抠图模型报错（BiRefNet 负 logits 被错误清零）\n• 降低大模型蒙版读取内存占用\n• 安卓仅发布 arm64 包",
+  "androidUrl": "https://github.com/lululuting/jianchang-release/releases/download/v1.1.5/jianchang.apk",
   "iosUrl": ""
 }
