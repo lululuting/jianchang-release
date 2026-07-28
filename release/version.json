@@ -1,9 +1,9 @@
 {
-  "versionCode": 8,
-  "versionName": "1.1.6",
+  "versionCode": 9,
+  "versionName": "1.1.7",
   "force": false,
   "title": "发现新版本",
-  "changelog": "• 新增「相册整理」：自选时间段（最长一年）一键导入日记\n• 已有日记的日期自动跳过；每天最多 3 张，按时间均匀抽样\n• 系统收藏照片优先作为当天第一张；支持 Live/动图\n• 导入时可选是否打标签，也可稍后在设置中补打",
-  "androidUrl": "https://github.com/lululuting/jianchang-release/releases/download/v1.1.6/jianchang.apk",
+  "changelog": "• 相册整理：可选相册来源，默认排除截图/微信等噪音相册\n• 支持按主题粗筛（人物/风景/食物等）\n• 日期选择改为底部滚轮；导入横幅可折叠\n• 已有日记日期仍自动跳过，每天最多 3 张",
+  "androidUrl": "https://github.com/lululuting/jianchang-release/releases/download/v1.1.7/jianchang.apk",
   "iosUrl": ""
 }
