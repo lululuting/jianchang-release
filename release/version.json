@@ -1,9 +1,9 @@
 {
-  "versionCode": 10,
-  "versionName": "1.1.8",
+  "versionCode": 9,
+  "versionName": "1.1.7",
   "force": false,
   "title": "发现新版本",
-  "changelog": "• 安卓抠图改为本机推理，大图更稳\n• 连续点赞、改配文时不再把刚改的内容盖掉",
-  "androidUrl": "https://github.com/lululuting/jianchang-release/releases/download/v1.1.8/jianchang.apk",
+  "changelog": "• 相册整理：可选相册来源，默认排除截图/微信等噪音相册\n• 支持按主题粗筛（人物/风景/食物等）\n• 日期选择改为底部滚轮；导入横幅可折叠\n• 已有日记日期仍自动跳过，每天最多 3 张",
+  "androidUrl": "https://github.com/lululuting/jianchang-release/releases/download/v1.1.7/jianchang.apk",
   "iosUrl": ""
 }
