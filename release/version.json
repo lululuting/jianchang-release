@@ -1,9 +1,9 @@
 {
-  "versionCode": 9,
-  "versionName": "1.1.7",
+  "versionCode": 11,
+  "versionName": "1.1.9",
   "force": false,
-  "title": "发现新版本",
-  "changelog": "• 相册整理：可选相册来源，默认排除截图/微信等噪音相册\n• 支持按主题粗筛（人物/风景/食物等）\n• 日期选择改为底部滚轮；导入横幅可折叠\n• 已有日记日期仍自动跳过，每天最多 3 张",
-  "androidUrl": "https://github.com/lululuting/jianchang-release/releases/download/v1.1.7/jianchang.apk",
+  "title": "重要更新：需备份后重装",
+  "changelog": "【重要】签名已更换，无法直接覆盖安装。\n\n要更新请按顺序：\n1. 设置 → 导出备份（存到相册/文件外）\n2. 卸载当前「见长」\n3. 安装本更新包\n4. 打开见长 → 设置 → 从备份恢复\n\n也可以不更新，继续用现在的版本；但之后不会再有能直接覆盖安装的新版本。\n\n• 安卓抠图改为本机推理，大图更稳\n• 连续点赞、改配文时不再把刚改的内容盖掉\n• 检查更新可重新拉清单、重新下载",
+  "androidUrl": "https://github.com/lululuting/jianchang-release/releases/download/v1.1.9/jianchang.apk",
   "iosUrl": ""
 }
